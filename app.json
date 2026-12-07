@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Praticando useEffect",
+    "slug": "app-useeffect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark"
+  }
+}
